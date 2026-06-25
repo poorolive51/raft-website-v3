@@ -180,14 +180,15 @@ header {
   content: '';
   position: absolute;
   inset: 0;
-  /* Light sand overlay so the layout feels bright and text is highly readable */
-  background: linear-gradient(90deg, rgba(250, 250, 249, 0.96) 0%, rgba(250, 250, 249, 0.88) 50%, rgba(250, 250, 249, 0.5) 100%);
+  /* Soft dark veil to ground the background carousel while keeping images crisp and unobscured */
+  background: rgba(28, 25, 24, 0.15);
   z-index: 1;
 }
 .slide-caption {
   position: absolute;
   bottom: 2.5rem; right: 3rem;
-  color: var(--color-text-muted);
+  color: rgba(255, 255, 255, 0.8);
+  text-shadow: 0 1px 4px rgba(0,0,0,0.4);
   font-family: var(--font-mono);
   font-size: 0.78rem;
   z-index: 5;
@@ -200,6 +201,16 @@ header {
   margin: 0 auto;
   padding: 0 3rem;
   width: 100%;
+  display: flex;
+  justify-content: flex-start;
+}
+.hero-card {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  padding: 4.5rem;
+  max-width: 640px;
+  box-shadow: 0 24px 64px rgba(28, 25, 24, 0.12);
+  z-index: 10;
 }
 .hero-tag {
   display: inline-block;
@@ -757,6 +768,15 @@ footer {
   .hero { min-height: 80vh; }
   .hero h1 { font-size: 2.5rem; }
   .hero-desc { font-size: 1rem; margin-bottom: 2rem; }
+  .hero-content { padding: 0 1.5rem; }
+  .hero-card {
+    padding: 3rem 2rem;
+    max-width: 100%;
+    background: rgba(250, 250, 249, 0.96);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  }
   .content-block { grid-template-columns: 1fr; margin-bottom: 4rem; }
   .content-block.reverse .block-image { order: 0; border-right: none; }
   .content-block.reverse .block-text { order: 0; }
