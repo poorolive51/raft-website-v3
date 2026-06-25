@@ -684,6 +684,41 @@ footer {
   font-size: 0.82rem; color: rgba(255,255,255,0.35);
 }
 
+/* ===== Decorative Background Illustrations ===== */
+.bg-illustration {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.04;
+  color: var(--color-accent);
+  transition: var(--transition);
+}
+.illustration-right {
+  right: -5%;
+  bottom: 5%;
+  width: 320px;
+  height: 320px;
+}
+.illustration-left {
+  left: -5%;
+  top: 10%;
+  width: 280px;
+  height: 280px;
+}
+.illustration-center {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 380px;
+  height: 380px;
+}
+
+/* Ensure sections holding illustrations have relative positioning */
+.section, .work-block, .content-block {
+  position: relative;
+  overflow: hidden;
+}
+
 /* ===== Responsive Layouts ===== */
 @media (max-width: 1024px) {
   h1 { font-size: 3rem; }
